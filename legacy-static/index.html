@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DRIVECHAP — Formation au code de la route et à la conduite en ligne.">
+  <title>DRIVECHAP — Apprenez à conduire en toute confiance</title>
+  <!-- Google Fonts — Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="80" tabindex="0">
+  <!-- Navbar -->
+  <nav id="mainNav" class="navbar navbar-expand-lg navbar-light fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="#accueil">
+        <span class="brand-icon me-2" aria-hidden="true">DC</span>
+        DRIVECHAP
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Ouvrir le menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item">
+            <a class="nav-link" href="#accueil">Accueil</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#formations">Formations</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#apropos">À propos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-drive px-4" href="#inscription">S'inscrire</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="accueil" class="hero-section d-flex align-items-center">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="container position-relative">
+      <div class="row align-items-center min-vh-100 py-5">
+        <div class="col-lg-7 reveal">
+          <p class="text-uppercase text-white-50 small fw-semibold mb-2 letter-space">Formation certifiante</p>
+          <h1 class="display-4 fw-bold text-white mb-4">Apprenez à conduire en toute confiance</h1>
+          <p class="lead text-white-75 mb-4">DRIVECHAP vous accompagne du code de la route jusqu'à la pratique, avec des contenus clairs et des parcours adaptés à votre rythme.</p>
+          <div class="d-flex flex-wrap gap-3">
+            <a id="inscription" class="btn btn-drive btn-lg px-5" href="#formations">Commencer la formation</a>
+            <a class="btn btn-outline-light btn-lg px-4" href="#apropos">Découvrir DRIVECHAP</a>
+          </div>
+        </div>
+        <div class="col-lg-5 mt-5 mt-lg-0 text-center reveal reveal-delay">
+          <div class="hero-card mx-auto p-4 rounded-4 shadow-lg">
+            <div class="row text-start g-3">
+              <div class="col-12">
+                <span class="badge bg-success-subtle text-success mb-2">Nouveau</span>
+                <h3 class="h5 fw-semibold mb-0">Pack complet</h3>
+                <p class="text-muted small mb-0">Code + entraînements + suivi</p>
+              </div>
+              <div class="col-6">
+                <div class="stat-box rounded-3 p-3 text-center">
+                  <span class="d-block fs-3 fw-bold text-success">98%</span>
+                  <span class="small text-muted">Satisfaction</span>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="stat-box rounded-3 p-3 text-center">
+                  <span class="d-block fs-3 fw-bold text-success">24/7</span>
+                  <span class="small text-muted">Accès cours</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Formations -->
+  <section id="formations" class="py-5 section-formations">
+    <div class="container py-lg-4">
+      <div class="text-center mb-5 reveal">
+        <h2 class="fw-bold section-title">Nos formations</h2>
+        <p class="text-muted mx-auto col-lg-6">Des modules structurés pour maîtriser le code de la route et préparer votre permis dans les meilleures conditions.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm card-formation reveal">
+            <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=600&h=340&fit=crop" class="card-img-top" alt="Route et panneaux — code de la route" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title h5 fw-semibold">Code de la route</h3>
+              <p class="card-text text-muted flex-grow-1">Théorie complète : panneaux, priorités, réglementation. Quiz et fiches récapitulatives pour ancrer les connaissances.</p>
+              <a href="#contact" class="btn btn-drive mt-auto align-self-start">En savoir plus</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm card-formation reveal">
+            <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=600&h=340&fit=crop" class="card-img-top" alt="Volant et conduite" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title h5 fw-semibold">Conduite</h3>
+              <p class="card-text text-muted flex-grow-1">Bases de la manœuvre, anticipation et sécurité. Préparez-vous sereinement aux leçons pratiques avec votre moniteur.</p>
+              <a href="#contact" class="btn btn-drive mt-auto align-self-start">En savoir plus</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 mx-md-auto mx-lg-0">
+          <div class="card h-100 border-0 shadow-sm card-formation reveal">
+            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=600&h=340&fit=crop" class="card-img-top" alt="Tests et examens blancs" loading="lazy">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title h5 fw-semibold">Tests & examens blancs</h3>
+              <p class="card-text text-muted flex-grow-1">Séries de questions chronométrées et corrections détaillées pour vous rapprocher des conditions réelles d'examen.</p>
+              <a href="#contact" class="btn btn-drive mt-auto align-self-start">En savoir plus</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- À propos -->
+  <section id="apropos" class="py-5 section-about">
+    <div class="container py-lg-4">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 reveal">
+          <div class="about-visual rounded-4 p-5 text-white position-relative overflow-hidden">
+            <div class="about-visual-pattern" aria-hidden="true"></div>
+            <h3 class="fw-bold position-relative">DRIVECHAP</h3>
+            <p class="mb-0 position-relative opacity-90">La mobilité accessible, la formation exigeante.</p>
+          </div>
+        </div>
+        <div class="col-lg-6 reveal reveal-delay">
+          <h2 class="fw-bold section-title mb-4">Qui sommes-nous ?</h2>
+          <p class="text-muted">DRIVECHAP est une plateforme de formation dédiée à l'apprentissage du code de la route et à la préparation à la conduite. Nous combinons pédagogie moderne et outils numériques pour un parcours fluide et motivant.</p>
+          <div class="mt-4">
+            <h3 class="h6 text-success text-uppercase fw-semibold mb-2">Mission</h3>
+            <p class="text-muted mb-4">Rendre la formation accessible à tous, avec des contenus à jour et un suivi clair, pour des conducteurs plus sûrs sur la route.</p>
+            <h3 class="h6 text-success text-uppercase fw-semibold mb-2">Vision</h3>
+            <p class="text-muted mb-0">Devenir la référence des auto-écoles en ligne en France, en alliant exigence pédagogique et expérience utilisateur irréprochable.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-5 section-contact">
+    <div class="container py-lg-4">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="text-center mb-5 reveal">
+            <h2 class="fw-bold section-title">Contactez-nous</h2>
+            <p class="text-muted">Une question sur nos formations ? Écrivez-nous, nous vous répondons rapidement.</p>
+          </div>
+          <form id="contactForm" class="card border-0 shadow-sm p-4 p-md-5 form-contact-card reveal" novalidate>
+            <div class="mb-3">
+              <label for="contactName" class="form-label fw-medium">Nom</label>
+              <input type="text" class="form-control form-control-lg" id="contactName" name="name" placeholder="Votre nom" autocomplete="name" required minlength="2">
+              <div class="invalid-feedback" id="nameFeedback">Veuillez saisir un nom d'au moins 2 caractères.</div>
+            </div>
+            <div class="row g-3 mb-1">
+              <div class="col-md-6">
+                <label for="contactEmail" class="form-label fw-medium">Email</label>
+                <input type="email" class="form-control form-control-lg" id="contactEmail" name="email" placeholder="vous@exemple.com" autocomplete="email" required>
+                <div class="invalid-feedback" id="emailFeedback">Veuillez saisir une adresse email valide.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="contactPhone" class="form-label fw-medium">Téléphone</label>
+                <div class="input-group input-group-lg">
+                  <span class="input-group-text border-end-0 bg-transparent" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="text-success opacity-75" viewBox="0 0 16 16" aria-hidden="true">
+                      <path fill-rule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z"/>
+                    </svg>
+                  </span>
+                  <input type="tel" class="form-control border-start-0 ps-0" id="contactPhone" name="phone" placeholder="06 12 34 56 78" autocomplete="tel" inputmode="tel" required>
+                </div>
+                <div class="invalid-feedback" id="phoneFeedback">Numéro français à 10 chiffres (ex. 06 12 34 56 78 ou +33 6 12 34 56 78).</div>
+              </div>
+            </div>
+            <div class="mb-4">
+              <label for="contactMessage" class="form-label fw-medium">Message</label>
+              <textarea class="form-control" id="contactMessage" name="message" rows="5" placeholder="Votre message..." required minlength="10"></textarea>
+              <div class="invalid-feedback" id="messageFeedback">Le message doit contenir au moins 10 caractères.</div>
+            </div>
+            <div id="formAlert" class="alert d-none mb-3" role="alert"></div>
+            <button type="submit" class="btn btn-drive btn-lg px-5">Envoyer</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="d-flex align-items-center mb-3">
+            <span class="brand-icon me-2">DC</span>
+            <span class="fw-bold text-white">DRIVECHAP</span>
+          </div>
+          <p class="text-white-50 small mb-0">Formation au code de la route et à la conduite, pensée pour vous.</p>
+        </div>
+        <div class="col-md-4">
+          <h3 class="h6 text-white fw-semibold mb-3">Liens utiles</h3>
+          <ul class="list-unstyled mb-0">
+            <li><a href="#accueil" class="footer-link">Accueil</a></li>
+            <li><a href="#formations" class="footer-link">Formations</a></li>
+            <li><a href="#apropos" class="footer-link">À propos</a></li>
+            <li><a href="#contact" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h3 class="h6 text-white fw-semibold mb-3">Suivez-nous</h3>
+          <div class="d-flex gap-3 social-links">
+            <a href="#" class="social-icon" aria-label="Facebook">f</a>
+            <a href="#" class="social-icon" aria-label="X (Twitter)">𝕏</a>
+            <a href="#" class="social-icon" aria-label="LinkedIn">in</a>
+            <a href="#" class="social-icon" aria-label="Instagram">◎</a>
+          </div>
+        </div>
+      </div>
+      <hr class="border-secondary my-4 opacity-25">
+      <p class="text-center text-white-50 small mb-0">&copy; <span id="year"></span> DRIVECHAP. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
